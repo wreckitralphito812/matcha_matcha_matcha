@@ -1,0 +1,272 @@
+{{ 'section-contact-form.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+
+  .apply-intro {
+    margin-bottom: 3.6rem;
+  }
+
+  .apply-intro p {
+    color: var(--color-foreground);
+    opacity: 0.75;
+    margin-top: 1rem;
+  }
+
+  .field--select select {
+    width: 100%;
+    padding: 1.5rem 1rem 0.5rem;
+    border: 0.1rem solid rgba(var(--color-foreground), 0.55);
+    background-color: transparent;
+    color: rgb(var(--color-foreground));
+    font-size: 1.4rem;
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23333' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1.2rem center;
+    cursor: pointer;
+    border-radius: var(--inputs-radius);
+  }
+
+  .field--select select:focus {
+    outline: 0.2rem solid rgba(var(--color-foreground), 0.5);
+    outline-offset: 0.3rem;
+    box-shadow: 0 0 0 0.3rem rgb(var(--color-background)), 0 0 0.5rem 0.4rem rgba(var(--color-foreground), 0.3);
+  }
+
+  .apply-form-divider {
+    border: none;
+    border-top: 0.1rem solid rgba(var(--color-foreground), 0.1);
+    margin: 2.4rem 0;
+  }
+
+  .apply-section-label {
+    font-size: 1.2rem;
+    letter-spacing: 0.1rem;
+    text-transform: uppercase;
+    opacity: 0.5;
+    margin-bottom: 1.6rem;
+    display: block;
+  }
+{%- endstyle -%}
+
+<div class="color-{{ section.settings.color_scheme }} gradient">
+  <div class="contact page-width page-width--narrow section-{{ section.id }}-padding">
+
+    <div class="apply-intro{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+      <h1 class="title">Apply for a Wholesale Account</h1>
+      <p>Fill out the form below and our team will review your application within 1–2 business days. Once approved, you'll receive a login link with access to wholesale pricing.</p>
+    </div>
+
+    {%- liquid
+      assign contact_form_class = 'isolate'
+      if settings.animations_reveal_on_scroll
+        assign contact_form_class = 'isolate scroll-trigger animate--slide-in'
+      endif
+    -%}
+
+    {%- form 'contact', id: 'WholesaleApplyForm', class: contact_form_class -%}
+
+      {%- if form.posted_successfully? -%}
+        <h2 class="form-status form-status-list form__message" tabindex="-1" autofocus>
+          {{- 'icon-success.svg' | inline_asset_content -}}
+          Thank you — your application has been received. We'll be in touch within 1–2 business days.
+        </h2>
+      {%- elsif form.errors -%}
+        <div class="form__message">
+          <h2 class="form-status caption-large text-body" role="alert" tabindex="-1" autofocus>
+            {{- 'icon-error.svg' | inline_asset_content -}}
+            Please check the form for errors and try again.
+          </h2>
+        </div>
+      {%- endif -%}
+
+      <span class="apply-section-label">Your details</span>
+
+      <div class="contact__fields">
+        <div class="field">
+          <input
+            class="field__input"
+            type="text"
+            id="ApplyForm-name"
+            name="contact[Name]"
+            value="{% if form.name %}{{ form.name }}{% elsif customer %}{{ customer.name }}{% endif %}"
+            placeholder="Contact name"
+            required
+          >
+          <label class="field__label" for="ApplyForm-name">Contact name <span aria-hidden="true">*</span></label>
+        </div>
+
+        <div class="field field--with-error">
+          <input
+            type="email"
+            id="ApplyForm-email"
+            class="field__input"
+            name="contact[email]"
+            spellcheck="false"
+            autocapitalize="off"
+            value="{% if form.email %}{{ form.email }}{% elsif customer %}{{ customer.email }}{% endif %}"
+            aria-required="true"
+            {% if form.errors contains 'email' %}
+              aria-invalid="true"
+            {% endif %}
+            placeholder="Business email"
+            required
+          >
+          <label class="field__label" for="ApplyForm-email">Business email <span aria-hidden="true">*</span></label>
+          {%- if form.errors contains 'email' -%}
+            <small class="contact__field-error">
+              <span class="visually-hidden">{{ 'accessibility.error' | t }}</span>
+              <span class="form__message">
+                <span class="svg-wrapper">{{- 'icon-error.svg' | inline_asset_content -}}</span>
+                {{ form.errors.translated_fields.email | capitalize }} {{ form.errors.messages.email }}
+              </span>
+            </small>
+          {%- endif -%}
+        </div>
+      </div>
+
+      <div class="contact__fields">
+        <div class="field">
+          <input
+            class="field__input"
+            type="text"
+            id="ApplyForm-business"
+            name="contact[Business Name]"
+            placeholder="Business name"
+            required
+          >
+          <label class="field__label" for="ApplyForm-business">Business name <span aria-hidden="true">*</span></label>
+        </div>
+
+        <div class="field">
+          <input
+            type="tel"
+            id="ApplyForm-phone"
+            class="field__input"
+            autocomplete="tel"
+            name="contact[Phone]"
+            pattern="[0-9\-\+\s]*"
+            placeholder="Phone number"
+          >
+          <label class="field__label" for="ApplyForm-phone">Phone number</label>
+        </div>
+      </div>
+
+      <hr class="apply-form-divider">
+      <span class="apply-section-label">About your business</span>
+
+      <div class="contact__fields">
+        <div class="field field--select">
+          <select id="ApplyForm-type" name="contact[Business Type]" required>
+            <option value="" disabled selected>Select business type</option>
+            <option value="Cafe">Cafe</option>
+            <option value="Hotel">Hotel</option>
+            <option value="Restaurant">Restaurant</option>
+            <option value="Distributor">Distributor</option>
+            <option value="Other">Other</option>
+          </select>
+          <label class="field__label" for="ApplyForm-type">Business type <span aria-hidden="true">*</span></label>
+        </div>
+
+        <div class="field field--select">
+          <select id="ApplyForm-volume" name="contact[Monthly Volume Estimate]" required>
+            <option value="" disabled selected>Select monthly volume</option>
+            <option value="Under 5 kg">Under 5 kg / month</option>
+            <option value="5–20 kg">5–20 kg / month</option>
+            <option value="20 kg and up">20 kg and up / month</option>
+          </select>
+          <label class="field__label" for="ApplyForm-volume">Monthly volume estimate <span aria-hidden="true">*</span></label>
+        </div>
+      </div>
+
+      <div class="field">
+        <input
+          class="field__input"
+          type="text"
+          id="ApplyForm-referral"
+          name="contact[How They Heard About Us]"
+          placeholder="e.g. Instagram, referral from a cafe, Google"
+        >
+        <label class="field__label" for="ApplyForm-referral">How did you hear about us?</label>
+      </div>
+
+      <div class="field">
+        <textarea
+          rows="5"
+          id="ApplyForm-notes"
+          class="text-area field__input"
+          name="contact[Additional Notes]"
+          placeholder="Anything else you'd like us to know (optional)"
+        >{{- form.body -}}</textarea>
+        <label class="form__label field__label" for="ApplyForm-notes">Additional notes</label>
+      </div>
+
+      <div class="contact__button">
+        <button type="submit" class="button">
+          Submit Application
+        </button>
+      </div>
+
+    {%- endform -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Wholesale Apply Form",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.colors.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 52
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 52
+    }
+  ],
+  "presets": [
+    {
+      "name": "Wholesale Apply Form"
+    }
+  ]
+}
+{% endschema %}

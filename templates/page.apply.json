@@ -1,0 +1,15 @@
+{
+  "sections": {
+    "wholesale_apply_form": {
+      "type": "wholesale-apply-form",
+      "settings": {
+        "color_scheme": "scheme-1",
+        "padding_top": 52,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "wholesale_apply_form"
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "sections": {
+    "hero": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "The matcha supplier for Philippine cafes.",
+            "heading_size": "h0"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>MatchaMatchaMatcha is a B2B wholesale supplier serving 300+ cafes, hotels, and food-service businesses across the Philippines. We supply consistent quality matcha — ceremonial to culinary — with reliable volume and personalized service.</p>"
+          }
+        },
+        "button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Apply for a Wholesale Account",
+            "button_link": "/pages/apply",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": ["heading", "text", "button"],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "who_we_serve": {
+      "type": "multicolumn",
+      "blocks": {
+        "cafe": {
+          "type": "column",
+          "settings": {
+            "title": "Cafes",
+            "text": "<p>Specialty and commercial cafes ordering regular volumes of barista and ceremonial grade matcha.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "hotel": {
+          "type": "column",
+          "settings": {
+            "title": "Hotels",
+            "text": "<p>Food and beverage teams sourcing premium matcha for in-room menus, restaurants, and coffee bars.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "restaurant": {
+          "type": "column",
+          "settings": {
+            "title": "Restaurants",
+            "text": "<p>Kitchens and pastry teams using culinary grade matcha for baking, plating, and beverages.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "distributor": {
+          "type": "column",
+          "settings": {
+            "title": "Distributors",
+            "text": "<p>Businesses reselling or distributing matcha to multiple outlets across the Philippines.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": ["cafe", "hotel", "restaurant", "distributor"],
+      "settings": {
+        "title": "Who We Serve",
+        "heading_size": "h2",
+        "image_width": "third",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "background_style": "none",
+        "button_style": "outline",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "grade_guide": {
+      "type": "multicolumn",
+      "blocks": {
+        "ceremonial": {
+          "type": "column",
+          "settings": {
+            "title": "Ceremonial Grade",
+            "text": "<p>First-harvest tencha, stone-ground to a fine powder. Bright green, umami-rich, and smooth. Best for serving straight, in premium lattes, or anywhere the matcha flavor is the feature.</p>",
+            "link_label": "Learn more",
+            "link": "/pages/grades"
+          }
+        },
+        "barista": {
+          "type": "column",
+          "settings": {
+            "title": "Barista \/ Latte Grade",
+            "text": "<p>Our cafe workhorse. Vibrant color, clean bitterness, and consistent performance in milk-based drinks. The highest-volume grade across our accounts — built for daily use behind the bar.</p>",
+            "link_label": "Learn more",
+            "link": "/pages/grades"
+          }
+        },
+        "culinary": {
+          "type": "column",
+          "settings": {
+            "title": "Culinary Grade",
+            "text": "<p>Robust and versatile. Ideal for baking, blending, soft serve, and high-volume kitchen applications where depth of flavor matters more than delicacy.</p>",
+            "link_label": "Learn more",
+            "link": "/pages/grades"
+          }
+        }
+      },
+      "block_order": ["ceremonial", "barista", "culinary"],
+      "settings": {
+        "title": "Our Matcha Grades",
+        "heading_size": "h2",
+        "image_width": "third",
+        "button_label": "See full grade guide",
+        "button_link": "/pages/grades",
+        "columns_desktop": 3,
+        "color_scheme": "scheme-2",
+        "background_style": "none",
+        "button_style": "outline",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "how_it_works": {
+      "type": "multicolumn",
+      "blocks": {
+        "step1": {
+          "type": "column",
+          "settings": {
+            "title": "1. Apply",
+            "text": "<p>Fill out our short wholesale application. Tell us about your business, volume needs, and how you plan to use the matcha.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "step2": {
+          "type": "column",
+          "settings": {
+            "title": "2. Get Approved",
+            "text": "<p>Our team reviews your application within 1–2 business days. Once approved, you receive a login link and your wholesale pricing tier.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "step3": {
+          "type": "column",
+          "settings": {
+            "title": "3. Start Ordering",
+            "text": "<p>Log in to your account, place orders at your negotiated pricing, and track your order history — all in one place.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": ["step1", "step2", "step3"],
+      "settings": {
+        "title": "How It Works",
+        "heading_size": "h2",
+        "image_width": "third",
+        "button_label": "Apply now",
+        "button_link": "/pages/apply",
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1",
+        "background_style": "none",
+        "button_style": "outline",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "pricing_teaser": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Wholesale pricing for approved accounts.",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We offer two pricing tiers based on monthly volume commitment. Pricing is available to approved wholesale accounts only — not visible to the public. Both tiers include access to our full grade range, flexible bag sizes, and dedicated account support.</p><p>Minimum order and volume commitment details are shared upon approval.</p>"
+          }
+        }
+      },
+      "block_order": ["heading", "text"],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "why_mmm": {
+      "type": "multicolumn",
+      "blocks": {
+        "supply": {
+          "type": "column",
+          "settings": {
+            "title": "Consistent Supply",
+            "text": "<p>We maintain deep inventory across all grades. Your cafe won't run short — even as global matcha supply continues to tighten.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "quality": {
+          "type": "column",
+          "settings": {
+            "title": "Quality Control",
+            "text": "<p>Every batch is verified for color, aroma, and grade consistency before it ships. What you order the first time is exactly what you receive every time.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "service": {
+          "type": "column",
+          "settings": {
+            "title": "Personalized Service",
+            "text": "<p>Every wholesale account gets a dedicated contact. We know your volume, your preferences, and your business — not just your order number.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": ["supply", "quality", "service"],
+      "settings": {
+        "title": "Why MatchaMatchaMatcha",
+        "heading_size": "h2",
+        "image_width": "third",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1",
+        "background_style": "none",
+        "button_style": "outline",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "faq": {
+      "type": "collapsible-content",
+      "blocks": {
+        "faq1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What is the minimum order?",
+            "icon": "none",
+            "row_content": "<p>We have a per-order minimum weight requirement. The exact MOQ is shared upon account approval and depends on your pricing tier. Both tiers have reasonable minimums suited to regular cafe ordering.</p>"
+          }
+        },
+        "faq2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How long does approval take?",
+            "icon": "none",
+            "row_content": "<p>Our team reviews applications within 1–2 business days. Once approved, you'll receive a login link and your account will be active immediately.</p>"
+          }
+        },
+        "faq3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What payment methods do you accept?",
+            "icon": "none",
+            "row_content": "<p>We accept card payments at checkout. For accounts with agreed terms, we also support net payment via bank transfer through a manual invoice process. Payment terms are discussed during onboarding.</p>"
+          }
+        },
+        "faq4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Do you deliver nationwide?",
+            "icon": "none",
+            "row_content": "<p>Yes. We deliver to all major areas across the Philippines. Delivery schedules and lead times are confirmed upon account approval.</p>"
+          }
+        },
+        "faq5": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I try the matcha before committing?",
+            "icon": "none",
+            "row_content": "<p>Sample requests are handled on a case-by-case basis. Reach out to us directly to discuss a sample arrangement before applying for a full account.</p>"
+          }
+        },
+        "faq6": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What if I want a private label product?",
+            "icon": "none",
+            "row_content": "<p>Private label inquiries are welcome. These are handled separately from the standard wholesale account process — contact us directly to discuss requirements and minimums.</p>"
+          }
+        }
+      },
+      "block_order": ["faq1", "faq2", "faq3", "faq4", "faq5", "faq6"],
+      "settings": {
+        "caption": "",
+        "heading": "Frequently Asked Questions",
+        "heading_size": "h2",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "scheme-1",
+        "container_color_scheme": "scheme-2",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "apply_cta": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ready to order wholesale?",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Apply for a wholesale account and get access to trade pricing, flexible ordering, and a dedicated account manager.</p>"
+          }
+        },
+        "button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Apply for a Wholesale Account",
+            "button_link": "/pages/apply",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": ["heading", "text", "button"],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "who_we_serve",
+    "grade_guide",
+    "how_it_works",
+    "pricing_teaser",
+    "why_mmm",
+    "faq",
+    "apply_cta"
+  ]
+}
