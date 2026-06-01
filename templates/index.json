@@ -1,0 +1,214 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner": {
+      "type": "image-banner",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Premium Matcha for Philippine Cafes",
+            "heading_size": "h0"
+          }
+        },
+        "buttons": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Apply for Wholesale",
+            "button_link_1": "/pages/apply",
+            "button_style_secondary_1": false,
+            "button_label_2": "Log In",
+            "button_link_2": "/account/login",
+            "button_style_secondary_2": true
+          }
+        }
+      },
+      "block_order": ["heading", "buttons"],
+      "settings": {
+        "image_overlay_opacity": 50,
+        "image_height": "large",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false,
+        "image_behavior": "none"
+      }
+    },
+    "grade_overview": {
+      "type": "multicolumn",
+      "blocks": {
+        "ceremonial": {
+          "type": "column",
+          "settings": {
+            "title": "Ceremonial Grade",
+            "text": "<p>Our finest grade, stone-ground from first-harvest tencha. Bright, umami-rich, and smooth. For serving straight or in premium lattes.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "barista": {
+          "type": "column",
+          "settings": {
+            "title": "Barista \/ Latte Grade",
+            "text": "<p>Our cafe workhorse. Vibrant color, balanced flavor, and consistent performance in milk-based drinks. Highest ordering volume across our accounts.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "culinary": {
+          "type": "column",
+          "settings": {
+            "title": "Culinary Grade",
+            "text": "<p>Robust and versatile. Ideal for baking, blending, and high-volume kitchen use where flavor depth matters more than delicacy.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": ["ceremonial", "barista", "culinary"],
+      "settings": {
+        "title": "Our Matcha Grades",
+        "heading_size": "h2",
+        "image_width": "third",
+        "button_label": "Learn about our grades",
+        "button_link": "/pages/grades",
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1",
+        "background_style": "none",
+        "button_style": "outline",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "social_proof": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Trusted by 300+ cafes across the Philippines.",
+            "heading_size": "h2"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>From specialty cafes to hotel chains, Ritual Matcha Co. is the preferred wholesale supplier for businesses that care about quality, consistency, and a reliable supply chain — even through the global matcha shortage.</p>"
+          }
+        }
+      },
+      "block_order": ["heading", "text"],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "why_matchaph": {
+      "type": "multicolumn",
+      "blocks": {
+        "supply": {
+          "type": "column",
+          "settings": {
+            "title": "Consistent Supply",
+            "text": "<p>We maintain deep inventory across all grades, ensuring your cafe never runs out — even as global matcha supply tightens.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "quality": {
+          "type": "column",
+          "settings": {
+            "title": "Quality Control",
+            "text": "<p>Every batch is verified for color, flavor, and grade consistency. What you order the first time is what you receive every time.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "service": {
+          "type": "column",
+          "settings": {
+            "title": "Personalized Service",
+            "text": "<p>A dedicated account manager for every wholesale client. We know your volume, your preferences, and your business by name.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": ["supply", "quality", "service"],
+      "settings": {
+        "title": "Why matcha.ph",
+        "heading_size": "h2",
+        "image_width": "third",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1",
+        "background_style": "none",
+        "button_style": "outline",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "apply_cta": {
+      "type": "rich-text",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ready to order wholesale?",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Apply for a wholesale account and get access to trade pricing, flexible ordering, and a dedicated account manager.</p>"
+          }
+        },
+        "button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Apply for a Wholesale Account",
+            "button_link": "/pages/apply",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": ["heading", "text", "button"],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    }
+  },
+  "order": [
+    "image_banner",
+    "grade_overview",
+    "social_proof",
+    "why_matchaph",
+    "apply_cta"
+  ]
+}
